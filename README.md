@@ -33,8 +33,9 @@ All photos are embedded inside `index.html`, so there is no `photos` folder to u
 
 1. **Technical SEO & Organic Growth**: crawlability fixes, JSON-LD and FAQ schema, `robots.txt`, internal linking, keyword and metadata work, Search Console reporting.
 2. **Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO)**: AI-search visibility strategy, an `/llms.txt` knowledge bundle, and location-focused landing pages.
-3. **Meta Ads Campaign Performance**: 68 campaigns managed, with reporting on delivery, leads, impressions, spend and cost per lead.
+3. **Meta Ads Campaign Performance**: 130 campaigns with spend across two Recaho ad accounts (`Recaho-System` Sep 2025–Dec 2026 & `Recaho-Digital` Nov 2023–Dec 2026), ₹31.31 lakh spend, 28.45M impressions, and 36,160 lead results.
 4. **Sales Enablement Tools**: a pricing calculator and proposal generator for the sales team.
+5. **Static Site Rebuild, Web Performance & AI-Readiness**: Zola SSG rebuild (`224` canonical pages, `108` redirects), WebP + OG-JPEG image pipeline (`305.7 → 53.9 MB`), `142` `FAQPage` + `72/72` `BlogPosting` schemas, `/llms-full.txt`, and `81` localized market snapshots.
 
 The figures on the page are reported platform and website-level metrics. They do not by themselves prove that a particular action caused the results. Generative AI reporting reflects impressions, not clicks, and does not cover every AI platform.
 
@@ -46,6 +47,7 @@ The Photography section shows an album card for each album. Clicking a card open
 |---|---|
 | Kashmir | 10 |
 | Sikkim | 97 |
+| Thailand | 37 |
 
 The photos are stored inside `index.html` as compressed WebP images (about 1280px on the long edge), which makes the file roughly 6.5 MB. The page loads photos only as you scroll, but the browser still has to download the whole HTML file once, so the first load can take a few seconds on a slow connection.
 
