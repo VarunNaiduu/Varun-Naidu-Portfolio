@@ -36,6 +36,7 @@ All photos are embedded inside `index.html`, so there is no `photos` folder to u
 3. **Meta Ads Campaign Performance**: 130 campaigns with spend across two Recaho ad accounts (`Recaho-System` Sep 2025–Dec 2026 & `Recaho-Digital` Nov 2023–Dec 2026), ₹31.31 lakh spend, 28.45M impressions, and 36,160 lead results.
 4. **Sales Enablement Tools**: a pricing calculator and proposal generator for the sales team.
 5. **Static Site Rebuild, Web Performance & AI-Readiness**: Zola SSG rebuild (`224` canonical pages, `108` redirects), WebP + OG-JPEG image pipeline (`305.7 → 53.9 MB`), `142` `FAQPage` + `72/72` `BlogPosting` schemas, `/llms-full.txt`, and `81` localized market snapshots.
+6. **[Lead Extractor](https://github.com/VarunNaiduu/Lead-Extractor)** adapts Sellbird for restaurant and channel partner research, website review and approval-based outreach.
 
 The figures on the page are reported platform and website-level metrics. They do not by themselves prove that a particular action caused the results. Generative AI reporting reflects impressions, not clicks, and does not cover every AI platform.
 
