@@ -1238,16 +1238,16 @@ const projects=[
  results:"Pre-deployment local build metrics verified after final edits on 7 December 2026. The audit measured local build output, image sizes and schema coverage. It did not measure changes in live rankings or traffic.",
  rm:[["305.72 → 53.91 MB","total image directory (-82.4%)","287.83 → 22.71 MB across 239 WebPs"],["203 → 0","images over 500 KB","Largest WebP is 274.7 KB"],["49 → 142","pages with FAQPage JSON-LD","93 visible FAQ accordions structured"],["72 / 72","blog posts with BlogPosting","0 missing dateModified or image"],["10,588","image references verified","0 missing · 0 broken in Playwright"],["3.16 MB","dead toolbar CSS stripped","646 unused Elfsight blocks removed"],["81","city & country snapshots","Regional tax & F&B context added"],["263 ms","full Zola static site build","224 pages · 108 redirects · 0 errors"]]}},
 {id:"leads",n:"06",title:"Lead Extractor",cat:"Sales Enablement",visual:"leads",
- summary:"Adapted Sellbird to research restaurant operators and potential POS partners. The tool reviews company websites and helps the sales team prepare outreach for human approval.",
+ summary:"I adapted Sellbird to research two groups for Recaho POS sales outreach. One list covers potential customers. The other covers companies that could sell or install the software.",
  skills:["Python","B2B prospecting","Website analysis","Sales enablement"],
  metrics:[["50","Potential clients","Restaurant and hospitality prospects"],["50","Potential partners","Resellers and service providers"]],
- note:"These counts reflect initial research. Business fit and contact details still need verification.",
- cs:{context:"A restaurant operator might buy POS software for its own outlets. A technology partner might install or resell it. Each requires different evidence of fit.",
- objective:"Give sales reviewers a source for each candidate and a clear reason to follow up.",
- contribution:"I adapted the open-source Sellbird project in Python and organized the research into separate client and partner lists.",
- work:["Added sitemap discovery to find pages beyond the homepage and filtered out duplicate pages.","Added summaries for larger websites so reviewers can assess a company’s services.","Defined separate checks for active food outlets and relevant partner services. Kept outreach subject to manual approval."],
+ note:"Each company still needs a review of its services and contact details.",
+ cs:{context:"A hotel listing alone tells me little about whether the hotel runs a restaurant. An IT association listing gives me the same problem when I look for POS resellers.",
+ objective:"Help the sales team check what each company does before deciding whom to contact.",
+ contribution:"I extended the Python code in Sellbird to find and summarize pages across a company website. I also set separate criteria for customers and channel partners.",
+ work:["Used sitemaps to find pages beyond the homepage and filtered out duplicates before summarizing larger sites.","For hotels, I look for evidence of an active food outlet. For potential partners, I check whether they resell POS software or integrate payment systems.","Kept manual approval in place for outgoing campaigns."],
  tools:["Python","XML sitemaps","CSV","Sellbird"],
- results:'The first research pass produced 50 potential clients and 50 potential channel partners for review. <a style="text-decoration:underline" href="https://github.com/VarunNaiduu/Lead-Extractor">View Lead Extractor on GitHub ↗</a>',rm:[]}}
+ results:'I compiled two lists for review, each with 50 companies. <a style="text-decoration:underline" href="https://github.com/VarunNaiduu/Lead-Extractor">View Lead Extractor on GitHub ↗</a>',rm:[]}}
 ];
 const cats=["All","SEO","AI Search","Web & SEO","Paid Media","Sales Enablement"];
 const skillGroups=[
