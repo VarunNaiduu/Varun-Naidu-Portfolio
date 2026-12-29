@@ -409,7 +409,7 @@ section[id] {
   flex-direction: column;
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 26px;
+  border-radius: 20px;
   overflow: hidden;
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease),
     border-color 0.3s;
@@ -419,8 +419,8 @@ section[id] {
   position: relative;
   background: var(--dark-bg);
   color: var(--dark-fg);
-  padding: clamp(18px, 3vw, 28px);
-  min-height: 250px;
+  padding: 16px;
+  min-height: 0;
   isolation: isolate;
   overflow: hidden;
 }
@@ -435,32 +435,32 @@ section[id] {
   mask-image: radial-gradient(ellipse at 70% 0%, #000 0%, transparent 75%);
   -webkit-mask-image: radial-gradient(ellipse at 70% 0%, #000 0%, transparent 75%);
 }
-@media (min-width: 900px) {
+@media (min-width: 640px) {
   .visual {
-    min-height: 330px;
+    min-height: 200px;
   }
 }
 .visual-tag {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.64rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: rgba(244, 241, 234, 0.6);
 }
 .big-num {
-  font-size: clamp(2rem, 4.6vw, 3.1rem);
-  line-height: 1;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  line-height: 1.05;
   letter-spacing: -0.04em;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 .metric-label {
-  font-size: 0.82rem;
+  font-size: 0.74rem;
   color: rgba(244, 241, 234, 0.72);
 }
 .metric-period {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.62rem;
   letter-spacing: 0.04em;
   color: var(--accent);
 }
@@ -468,39 +468,39 @@ section[id] {
 .flow-step {
   position: relative;
   display: flex;
-  gap: 14px;
+  gap: 10px;
   align-items: flex-start;
-  padding: 12px 14px;
+  padding: 7px 10px;
   border: 1px solid rgba(244, 241, 234, 0.16);
-  border-radius: 14px;
+  border-radius: 10px;
   background: rgba(244, 241, 234, 0.04);
 }
 .flow-step + .flow-step::before {
   content: "";
   position: absolute;
-  left: 27px;
-  top: -13px;
+  left: 20px;
+  top: -8px;
   width: 1px;
-  height: 12px;
+  height: 7px;
   background: rgba(244, 241, 234, 0.35);
 }
 .flow-index {
   flex: none;
-  width: 26px;
-  height: 26px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
   display: grid;
   place-items: center;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.65rem;
   background: var(--accent);
   color: var(--on-accent);
 }
 
 .mock-tile {
   border: 1px solid rgba(244, 241, 234, 0.18);
-  border-radius: 14px;
-  padding: 14px;
+  border-radius: 10px;
+  padding: 9px 10px;
   background: rgba(244, 241, 234, 0.04);
 }
 .mock-line {
@@ -817,8 +817,11 @@ body{font-family:var(--font-sans)}
 .ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:.8rem;font-family:var(--font-mono)}
 .two{display:grid;gap:40px}
 .pillars{display:grid;gap:36px 32px;margin-top:64px}
-.cards{display:grid;gap:24px;margin-top:32px}
-.card-body{display:flex;flex-direction:column;flex:1;padding:24px}
+.cards{display:grid;gap:16px;margin-top:24px}
+.card-body{display:flex;flex-direction:column;flex:1;padding:16px 18px}
+.project-card .card-body .chips{margin-top:12px!important;gap:6px}
+.project-card .card-body .chips .chip{min-height:24px!important;padding:0 9px;font-size:.7rem!important}
+.project-card .btn{min-height:38px;padding:0 16px;font-size:.84rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .skills-grid{display:grid;gap:16px;margin-top:24px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-top:40px;scrollbar-width:none}
@@ -829,8 +832,9 @@ body{font-family:var(--font-sans)}
 .case-sec{display:grid;gap:10px}
 .metric-box{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}
 @media(min-width:600px){.cta-row{flex-direction:row;flex-wrap:wrap;align-items:center}.pillars{grid-template-columns:1fr 1fr}.form-grid.c2{grid-template-columns:1fr 1fr}.skills-grid{grid-template-columns:1fr 1fr}}
-@media(min-width:1100px){.nav-links{display:flex}.nav-cta{display:inline-flex}.menu-btn,.mobile-menu{display:none!important}}@media(min-width:900px){.two{grid-template-columns:.8fr 1.2fr;gap:80px}.cards{grid-template-columns:1fr 1fr;gap:32px}.case-sec{grid-template-columns:190px 1fr;gap:32px}.tabs{flex-wrap:wrap;overflow:visible}}
-@media(min-width:1000px){.hero-grid{grid-template-columns:1.5fr 1fr;gap:64px}.pillars{grid-template-columns:repeat(4,1fr)}.skills-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr;gap:20px}}
+@media(min-width:1100px){.nav-links{display:flex}.nav-cta{display:inline-flex}.menu-btn,.mobile-menu{display:none!important}}@media(min-width:900px){.two{grid-template-columns:.8fr 1.2fr;gap:80px}.case-sec{grid-template-columns:190px 1fr;gap:32px}.tabs{flex-wrap:wrap;overflow:visible}}
+@media(min-width:1000px){.hero-grid{grid-template-columns:1.5fr 1fr;gap:64px}.pillars{grid-template-columns:repeat(4,1fr)}.skills-grid{grid-template-columns:repeat(3,1fr)}.cards{grid-template-columns:repeat(3,1fr);gap:20px}}
 @media(min-width:960px){.contact-grid{grid-template-columns:1fr 1.05fr!important;gap:80px!important}}
 .contact-grid{display:grid;gap:56px}
 .hidden{display:none}
@@ -1055,8 +1059,8 @@ html{scrollbar-gutter:stable}
 <section id="work" class="section" style="border-top:1px solid var(--line)" aria-labelledby="work-h">
   <div class="wrap">
     <div class="rv"><p class="eyebrow">Selected work</p>
-      <h2 id="work-h" class="h2" style="margin-top:20px;max-width:18ch">Six projects in SEO, paid ads, web development and sales tools.</h2>
-      <p class="lead" style="margin-top:20px;max-width:56ch">Case studies include work completed, reported results and reporting periods. Figures come from Search Console, Meta Ads exports and local build audits.</p></div>
+      <h2 id="work-h" class="h2" style="margin-top:20px;max-width:20ch">Eight projects and contributions across SEO, paid ads, web performance and AI tools.</h2>
+      <p class="lead" style="margin-top:20px;max-width:56ch">Case studies include work completed, reported results and reporting periods, with external repository roles badged as Contributor. Figures come from Search Console, Meta Ads exports and local build audits.</p></div>
     <div id="filters" class="chips" style="margin-top:40px" role="group" aria-label="Filter projects by category"></div>
     <p class="sr-only" role="status" aria-live="polite" id="count"></p>
     <ul id="cards" class="cards"></ul>
@@ -1247,9 +1251,65 @@ const projects=[
  contribution:"I extended the Python code in Sellbird to find and summarize pages across a company website. I also set separate criteria for customers and channel partners.",
  work:["Used sitemaps to find pages beyond the homepage and filtered out duplicates before summarizing larger sites.","For hotels, I look for evidence of an active food outlet. For potential partners, I check whether they resell POS software or integrate payment systems.","Kept manual approval in place for outgoing campaigns."],
  tools:["Python","XML sitemaps","CSV","Sellbird"],
- results:'I compiled two lists for review, each with 50 companies. <a style="text-decoration:underline" href="https://github.com/VarunNaiduu/Lead-Extractor">View Lead Extractor on GitHub ↗</a>',rm:[]}}
+ results:'I compiled two lists for review, each with 50 companies. <a style="text-decoration:underline" href="https://github.com/VarunNaiduu/Lead-Extractor">View Lead Extractor on GitHub ↗</a>',rm:[]}},
+{id:"menu-ninja",n:"07",title:"Menu Ninja (Contributor)",cat:"AI & Web",role:"Contributor",visual:"menu",
+ summary:"Contributed backend hardening, validation fixes, user-selectable Gemini model support (including Hydrogen, Neon, and Carbon), and UI/doc cleanup to an existing FastAPI + JS menu-extraction app.",
+ skills:["FastAPI","Python","Gemini API","JavaScript","HTML / CSS","Security & cleanup"],
+ metrics:[["FastAPI + JS","Backend & extractor hardening","database · extractors · validation"],["All Gemini","Pre-execution model selector","Hydrogen · Neon · Carbon · Pro · Flash"],["3 commits","Security, model UI & tests","tests/test_core.py updated"],["Cleanups","Legacy JS & docs refreshed","README · SECURITY · .env.example"]],
+ note:"Contributor only — core application created by Naman. My work focused on persistence/extraction hardening, model selection, tests, and documentation cleanup.",
+ cs:{context:"Contributor to an existing FastAPI + vanilla JS menu extraction web application (namank2011/menuninjabynamank).",
+ objective:"Harden database persistence and menu file extraction, let users choose their Gemini model before running extraction, and clean up legacy code and project documentation.",
+ contribution:"Submitted three focused commits spanning backend persistence/extraction validation, pre-execution Gemini model selection across UI and API layers, unit tests, and repository documentation.",
+ work:["Hardened persistence, file extraction, and request validation in backend/database.py, backend/file_extractors.py, backend/main.py, and backend/validation.py.",
+ "Added a pre-execution Gemini model picker in frontend/index.html and frontend/static/app.js wired through backend/ollama_client.py, supporting all available Gemini models including Gemini 4 Hydrogen, Neon, and Carbon.",
+ "Removed legacy unused JS handlers and leftover root diagnostic files, and updated README.md, SECURITY.md, .env.example, requirements.txt, and tests/test_core.py."],
+ tools:["Python","FastAPI","Gemini API","JavaScript","HTML / CSS","Automated unit tests"],
+ results:'All contributed changes and test updates are pushed on GitHub. <a style="text-decoration:underline" href="https://github.com/namank2011/menuninjabynamank">View Menu Ninja on GitHub ↗</a>',
+ rm:[["3","commits contributed","Hardening · model picker · all Gemini models"],["Backend","database, extractors & validation","FastAPI API & Ollama/Gemini client"],["Frontend","Model selector & JS cleanup","frontend/index.html · app.js · style.css"],["Tests","Unit test assertions added","tests/test_core.py"]]}},
+{id:"wonder-world",n:"08",title:"Wonder World Kids Learning (Contributor)",cat:"Web & SEO",role:"Contributor",visual:"wonder",
+ summary:"Contributed Express gzip compression, Cache-Control asset policies, and Vite manualChunks bundle splitting on top of an early-learning React/Three.js platform alongside its existing SEO and WebP updates.",
+ skills:["Web performance","Vite manualChunks","Express compression","Cache-Control headers","Code splitting"],
+ metrics:[["39 / 39","Automated test suites passing","npm test · 0 failed"],["441 ms","Production Vite build","5 manualChunks isolated"],["150.4 kB","Three.js chunk split (gzip)","vendor-motion 40.6 kB gzip"],["1y / 30d","Immutable & WebP Cache-Control","Express gzip ≥1 KB threshold"]],
+ note:"Contributor only — platform, 45 games, 3D islands, SEO/blog content, and WebP previews belong to the repository author. My pushed commit (2dfbf68) added Express compression/caching and Vite chunk splitting.",
+ cs:{context:"Contributor to Wonder World Kids Learning (namankshetri7-maker/Game), a React, Vite, Express, and Three.js educational platform with 45 offline learning games and printable books.",
+ objective:"Improve delivery efficiency and asset caching on top of the site's lazy-loaded 3D simulator, deferred PWA registration, and WebP cover pipeline without disturbing existing SEO or automated test invariants.",
+ contribution:"Re-synced cleanly onto the upstream holiday/SEO commit (56d1c50) and contributed commit 2dfbf68 adding Express gzip compression, granular Cache-Control headers, and Vite Rollup/Rolldown manualChunks splitting.",
+ work:["Added compression({ threshold: 1024 }) middleware and Cache-Control headers in server.ts (30-day caching for /assets/opt, 1-year immutable caching for production /fonts and /assets, and no-cache for index.html and sw.js).",
+ "Configured build.rollupOptions.output.manualChunks in vite.config.ts to separate vendor-three, vendor-motion, vendor-icons, vendor-react, and wonderworld-catalog-data cleanly.",
+ "Verified TypeScript lint (0 errors), all 39 automated test suites (including Suite 33), and production Vite build (441 ms; Workbox precache 93 entries / 3495.53 KiB) before pushing to main."],
+ tools:["TypeScript","Vite","Express","compression middleware","HTTP Cache-Control","Rollup / Rolldown manualChunks"],
+ results:'Merged cleanly on main and verified locally with lint, test, and build passing. <a style="text-decoration:underline" href="https://github.com/namankshetri7-maker/Game">View repository on GitHub ↗</a> · <a style="text-decoration:underline" href="https://wonderworldkidslearning.space/">Visit live site ↗</a>',
+ rm:[["39 / 39","automated test suites","tsc --noEmit · node --test"],["441 ms","Vite production build","93 Workbox precache entries"],["150.41 kB","vendor-three chunk (gzip)","Loaded only when 3D is requested"],["40.60 kB","vendor-motion chunk (gzip)","Deferred from initial landing load"]]}},
+{id:"support",n:"09",title:"Recaho Customer Support Agent",cat:"AI & Web",visual:"support",
+ summary:"Built a Parlant 4.0.9 + Gemini front-door customer support agent for Recaho POS, wired to AWS AppSync GraphQL ticket creation, Cognito auth, 5 MB image attachments, and an embeddable React widget.",
+ skills:["Parlant","Google Gemini","AWS AppSync GraphQL","React widget","Python"],
+ metrics:[["6","Issue Type playbooks","Application, Data, Printer, Setup, Training, Query"],["24 hr","Resolution SLA","Automated Backlog OPEN ticket creation"],["5 MB","Binary image attachments","POST /attachments + AppSync EmailAttachmentInput"],["1","Drop-in React widget","RecahoSupportWidget.jsx + GitHub Pages UI"]],
+ note:"Demo-phase service wired to Recaho's AppSync GraphQL endpoint and Cognito JWT forwarding.",
+ cs:{context:"Built for Recaho POS customer support to troubleshoot common restaurant issues before escalating unresolved cases to the support backlog.",
+ objective:"Automate first-line troubleshooting across Recaho's 6 exact Issue Type categories and submit complete, attachment-backed tickets directly into the Backlog OPEN queue.",
+ contribution:"Implemented the Parlant + Gemini 3.1 Flash Lite backend in main.py, AWS AppSync sendEmailWithData integration, Cognito token refresh, binary image upload handling, and the RecahoSupportWidget.jsx frontend.",
+ work:["Configured 6 tailored troubleshooting playbooks (Application Issue, Data Issue, Printer Issue, Training Required, Setup Pending, Query) before ticket creation.",
+ "Wired create_open_ticket to Recaho's AWS AppSync GraphQL sendEmailWithData mutation (ap-south-1) with Cognito JWT forwarding and service-account token refresh.",
+ "Added POST /attachments (up to 5 MB base64 images) and built both the GitHub Pages test UI and RecahoSupportWidget.jsx for mysnaptrade integration."],
+ tools:["Python","Parlant 4.0.9","Gemini 3.1 Flash Lite","AWS AppSync GraphQL","Amazon Cognito","React"],
+ results:'Verified end-to-end GraphQL ticket submission with binary PNG attachments (200 OK). <a style="text-decoration:underline" href="https://github.com/VarunNaiduu/Recaho-Support">View Recaho-Support on GitHub ↗</a>',
+ rm:[["6","Issue Type categories","Exact Recaho dropdown mapping"],["24 hr","Support SLA","Logged in open_backlog.json + AppSync"],["5 MB","Attachment limit","Validated base64 upload endpoint"]]}},
+{id:"infogain",n:"10",title:"Recaho Information Gain Research",cat:"SEO",visual:"infogain",
+ summary:"Built a Python 3.13 static HTML extraction and SEO intelligence pipeline to audit Recaho staging and production pages across 21 information-gain hypotheses.",
+ skills:["Python","Technical SEO","Information Gain","HTML extraction","Data auditing"],
+ metrics:[["269 / 270","Staging URLs extracted","0 failures · 37 redirects logged"],["422","Production URLs audited","407 empty static bodies flagged"],["21","Information-gain hypotheses","IG001–IG021 structured for review"],["9 / 9","Offline unit tests passing","unittest suite · 0 failures"]],
+ note:"Private research repository; production content recovery remains separate from static HTML extraction where client-side rendering returns empty bodies.",
+ cs:{context:"Created as part of Recaho POS SEO and content strategy to compare staging and production URLs and gather verifiable product/compliance evidence.",
+ objective:"Inventory robots.txt, sitemaps, llms.txt, schema blocks, and page claims offline while keeping original HTML and derived outputs strictly separated.",
+ contribution:"Built the modular Python 3.13 extractor (extractor.py, content.py, transport.py, reports.py, validate.py) with retry/resume caching and offline unit tests.",
+ work:["Implemented robots.txt-compliant discovery, 5-page smoke testing, and resumable batch crawling with SHA-256 source manifests.",
+ "Extracted 269/270 staging URLs cleanly and audited 422 production URLs, identifying 407 empty static HTML responses requiring separate JS-rendering checks.",
+ "Structured 21 information-gain research hypotheses (IG001–IG021) covering POS outages, Mind AI, GST/e-invoicing, ZATCA, and MRA compliance."],
+ tools:["Python 3.13","XML sitemaps","HTML parsing","SHA-256 manifests","unittest"],
+ results:'Drained both discovery queues and validated all 9 offline unit tests. <a style="text-decoration:underline" href="https://github.com/VarunNaiduu/recaho-information-gain">Private repo on GitHub ↗</a>',
+ rm:[["269 / 270","staging URLs","0 extractor failures"],["422","production URLs","407 empty static bodies flagged"],["9 / 9","offline unit tests","test_core.py + test_resume.py"]]}}
 ];
-const cats=["All","SEO","AI Search","Web & SEO","Paid Media","Sales Enablement"];
+const cats=["All","SEO","AI Search","Web & SEO","AI & Web","Paid Media","Sales Enablement","Contributor"];
 const skillGroups=[
 ["seo","SEO & AI Search","Visibility in search engines and AI answer platforms.",["Technical SEO","On-page SEO","Off-page SEO","GEO","AEO","Schema markup","Keyword research"]],
 ["analytics","Analytics & Reporting","Campaign and website reporting.",["Google Analytics 4","Google Tag Manager","Looker Studio","Power BI","Campaign performance analysis"]],
@@ -1277,23 +1337,24 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ========= projects ========= */
 function visual(p){
- if(p.visual==="seo")return `<div class="visual"><p class="visual-tag">Organic search · Recaho POS</p><div style="margin-top:16px;min-height:44px;display:flex;align-items:center;gap:12px;border-radius:999px;padding:0 16px;font-size:.875rem;border:1px solid rgba(244,241,234,.22);background:rgba(244,241,234,.05);color:rgba(244,241,234,.7)">⌕ Reported search performance · Apr - Oct 2026</div><ul style="margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px">${p.metrics.map(m=>`<li><p class="big-num" data-count="${esc(m[0])}">${esc(m[0])}</p><p class="metric-label" style="margin-top:8px">${esc(m[1])}</p><p class="metric-period" style="margin-top:4px">${esc(m[2])}</p></li>`).join("")}</ul></div>`;
- if(p.visual==="geo")return `<div class="visual"><p class="visual-tag">Search Console · Generative AI · 18 May - 27 Oct 2026</p><ul style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px">${p.metrics.map(m=>`<li class="mock-tile"><p class="big-num" style="font-size:clamp(1.35rem,3.6vw,2rem)" data-count="${esc(m[0])}">${esc(m[0])}</p><p class="metric-label" style="margin-top:8px;line-height:1.3">${esc(m[1])}</p></li>`).join("")}</ul></div>`;
- if(p.visual==="ads")return `<div class="visual"><p class="visual-tag">2 Meta Ad Accounts · Updated Dec 2026</p><ul style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px">${p.metrics.map(m=>`<li class="mock-tile"><p class="big-num" style="font-size:clamp(1.35rem,3.6vw,2rem)" data-count="${esc(m[0])}">${esc(m[0])}</p><p class="metric-label" style="margin-top:8px;line-height:1.3">${esc(m[1])}</p></li>`).join("")}</ul></div>`;
- if(p.visual==="zola"||p.visual==="leads")return `<div class="visual"><p class="visual-tag">${p.visual==="leads"?"Prospect research · Initial shortlist":"Zola Rebuild &amp; Audit · Dec 2026"}</p><ul style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px">${p.metrics.map(m=>`<li class="mock-tile"><p class="big-num" style="font-size:clamp(1.15rem,3vw,1.65rem)">${esc(m[0])}</p><p class="metric-label" style="margin-top:8px;line-height:1.3">${esc(m[1])}</p><p class="metric-period" style="margin-top:4px">${esc(m[2])}</p></li>`).join("")}</ul></div>`;
- return `<div class="visual"><p class="visual-tag">Pricing calculator · How it works</p><ol style="margin-top:16px;display:grid;gap:12px">${[["Client details","Name, location, setup type, currency"],["Select plan","Standard or PRO, with included add-on picks"],["Add-ons & pricing","59-module catalogue, live Year 1 and Year 2 totals"],["Custom quote & output","Price floor, list vs custom · copy or print / PDF"]].map((x,i)=>`<li class="flow-step"><span class="flow-index">${i+1}</span><div><p style="font-size:.95rem;font-weight:600;line-height:1.2">${x[0].replace("&","&amp;")}</p><p class="metric-label" style="margin-top:2px">${x[1]}</p></div></li>`).join("")}</ol></div>`;
+ if(p.visual==="seo")return `<div class="visual"><p class="visual-tag">Organic search · Recaho POS</p><div style="margin-top:10px;min-height:34px;display:flex;align-items:center;gap:8px;border-radius:999px;padding:0 12px;font-size:.78rem;border:1px solid rgba(244,241,234,.22);background:rgba(244,241,234,.05);color:rgba(244,241,234,.7)">⌕ Reported search performance · Apr - Oct 2026</div><ul style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px">${p.metrics.map(m=>`<li><p class="big-num" data-count="${esc(m[0])}">${esc(m[0])}</p><p class="metric-label" style="margin-top:4px">${esc(m[1])}</p><p class="metric-period" style="margin-top:2px">${esc(m[2])}</p></li>`).join("")}</ul></div>`;
+ if(p.visual==="geo")return `<div class="visual"><p class="visual-tag">Search Console · Generative AI · 18 May - 27 Oct 2026</p><ul style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px">${p.metrics.map(m=>`<li class="mock-tile"><p class="big-num" style="font-size:clamp(1.15rem,1.9vw,1.5rem)" data-count="${esc(m[0])}">${esc(m[0])}</p><p class="metric-label" style="margin-top:4px;line-height:1.25">${esc(m[1])}</p></li>`).join("")}</ul></div>`;
+ if(p.visual==="ads")return `<div class="visual"><p class="visual-tag">2 Meta Ad Accounts · Updated Dec 2026</p><ul style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px">${p.metrics.map(m=>`<li class="mock-tile"><p class="big-num" style="font-size:clamp(1.15rem,1.9vw,1.5rem)" data-count="${esc(m[0])}">${esc(m[0])}</p><p class="metric-label" style="margin-top:4px;line-height:1.25">${esc(m[1])}</p></li>`).join("")}</ul></div>`;
+ const tileTags={zola:"Zola Rebuild &amp; Audit · Dec 2026",leads:"Prospect research · Initial shortlist",menu:"Contributor · FastAPI + Gemini",wonder:"Contributor · Vite + Express + Web Perf",support:"Front-Door AI · Parlant + Gemini",infogain:"Information Gain · Audit &amp; SEO"};
+ if(tileTags[p.visual])return `<div class="visual"><p class="visual-tag">${tileTags[p.visual]}</p><ul style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px">${p.metrics.map(m=>`<li class="mock-tile"><p class="big-num" style="font-size:clamp(.95rem,1.5vw,1.2rem)">${esc(m[0])}</p><p class="metric-label" style="margin-top:4px;line-height:1.25">${esc(m[1])}</p><p class="metric-period" style="margin-top:2px">${esc(m[2])}</p></li>`).join("")}</ul></div>`;
+ return `<div class="visual"><p class="visual-tag">Pricing calculator · How it works</p><ol style="margin-top:10px;display:grid;gap:7px">${[["Client details","Name, location, setup type, currency"],["Select plan","Standard or PRO, with included add-on picks"],["Add-ons & pricing","59-module catalogue, live Year 1 and Year 2 totals"],["Custom quote & output","Price floor, list vs custom · copy or print / PDF"]].map((x,i)=>`<li class="flow-step"><span class="flow-index">${i+1}</span><div><p style="font-size:.82rem;font-weight:600;line-height:1.2">${x[0].replace("&","&amp;")}</p><p class="metric-label" style="margin-top:1px">${x[1]}</p></div></li>`).join("")}</ol></div>`;
 }
 let filter="All";
 function renderCards(){
- const list=projects.filter(p=>filter==="All"||p.cat===filter);
+ const list=projects.filter(p=>filter==="All"||(filter==="Contributor"?p.role==="Contributor":p.cat===filter));
  $("#count").textContent=`Showing ${list.length} of ${projects.length} projects`;
  $("#cards").innerHTML=list.map(p=>`<li style="display:flex"><article class="project-card" data-v="${p.visual}" style="width:100%" aria-labelledby="${p.id}-t">${visual(p)}<div class="card-body">
- <div style="display:flex;justify-content:space-between;align-items:center"><span class="chip">${p.cat}</span><span style="font:.75rem var(--font-mono);color:var(--ink-3)">${p.n}</span></div>
- <h3 id="${p.id}-t" style="margin-top:16px;font-size:1.5rem;font-weight:600;line-height:1.15;letter-spacing:-.02em">${p.title}</h3>
- <p style="margin-top:12px;color:var(--ink-2)">${p.summary}</p>
- <ul class="chips" style="margin-top:20px" aria-label="Skills used">${p.skills.map(s=>`<li class="chip" style="min-height:28px;font-size:.75rem">${s}</li>`).join("")}</ul>
- <p style="margin-top:20px;font-size:.8rem;line-height:1.4;color:var(--ink-3)">${p.note}</p>
- <div style="margin-top:auto;padding-top:24px"><button type="button" class="btn btn-primary" data-open="${p.id}" aria-haspopup="dialog">View case study ↗<span class="sr-only"> for ${p.title}</span></button></div>
+ <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip" style="min-height:24px;padding:0 9px;font-size:.7rem">${p.cat}</span>${p.role?`<span class="chip" style="min-height:24px;padding:0 9px;font-size:.7rem;border-color:var(--accent);color:var(--accent-ink)">${p.role}</span>`:""}</div><span style="font:.7rem var(--font-mono);color:var(--ink-3)">${p.n}</span></div>
+ <h3 id="${p.id}-t" style="margin-top:10px;font-size:1.15rem;font-weight:600;line-height:1.2;letter-spacing:-.02em">${p.title}</h3>
+ <p style="margin-top:8px;font-size:.88rem;line-height:1.45;color:var(--ink-2)">${p.summary}</p>
+ <ul class="chips" style="margin-top:12px" aria-label="Skills used">${p.skills.map(s=>`<li class="chip" style="min-height:24px;font-size:.7rem">${s}</li>`).join("")}</ul>
+ <p style="margin-top:12px;font-size:.74rem;line-height:1.35;color:var(--ink-3)">${p.note}</p>
+ <div style="margin-top:auto;padding-top:14px"><button type="button" class="btn btn-primary" data-open="${p.id}" aria-haspopup="dialog">View case study ↗<span class="sr-only"> for ${p.title}</span></button></div>
  </div></article></li>`).join("");
  $$("[data-count]").forEach(countUp);
 }
@@ -1320,7 +1381,7 @@ function openCase(id){
  ["04","Work performed",`<ul style="display:grid;gap:10px">${c.work.map(w=>`<li style="display:flex;gap:12px"><span style="margin-top:.7em;width:6px;height:6px;flex:none;border-radius:50%;background:var(--accent)"></span><span>${w}</span></li>`).join("")}</ul>`],
  ["05","Tools and techniques",`<ul class="chips">${c.tools.map(t=>`<li class="chip">${t}</li>`).join("")}</ul>`],
  ["06","Results and evidence",`<p>${c.results}</p>${c.rm.length?`<ul style="margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px">${c.rm.map(m=>`<li class="metric-box"><p style="font-size:1.5rem;font-weight:600;letter-spacing:-.02em">${m[0]}</p><p style="margin-top:4px;font-size:.875rem;color:var(--ink-2)">${m[1]}</p><p style="margin-top:4px;font:.68rem var(--font-mono);color:var(--accent-ink)">${m[2]}</p></li>`).join("")}</ul>`:""}`]];
- dlg.innerHTML=`<div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:clamp(20px,3vw,32px);border-bottom:1px solid var(--line)"><div><p class="case-h">Case study · ${p.cat}</p><h3 id="case-title" style="margin-top:8px;font-size:clamp(1.5rem,4vw,2.25rem);font-weight:600;line-height:1.15;letter-spacing:-.02em">${p.title}</h3></div><button type="button" class="close-btn" style="flex:none" data-close aria-label="Close case study">✕</button></div>
+ dlg.innerHTML=`<div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:clamp(20px,3vw,32px);border-bottom:1px solid var(--line)"><div><p class="case-h">Case study · ${p.cat}${p.role?` · ${p.role}`:""}</p><h3 id="case-title" style="margin-top:8px;font-size:clamp(1.5rem,4vw,2.25rem);font-weight:600;line-height:1.15;letter-spacing:-.02em">${p.title}</h3></div><button type="button" class="close-btn" style="flex:none" data-close aria-label="Close case study">✕</button></div>
  <div class="case-scroll" style="padding:clamp(20px,3vw,32px)"><div style="display:grid;gap:36px">${secs.map(s=>`<section class="case-sec" aria-labelledby="cs-${s[0]}"><h4 id="cs-${s[0]}" class="case-h" style="padding-top:4px">${s[0]} : ${s[1]}</h4><div style="color:var(--ink-2)">${s[2]}</div></section>`).join("")}
  <p class="metric-box" style="font-size:.875rem;color:var(--ink-2)"><strong style="color:var(--ink)">Limitations and attribution: </strong>${p.note}</p>
  </div>

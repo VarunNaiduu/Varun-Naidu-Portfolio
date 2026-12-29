@@ -37,6 +37,10 @@ All photos are embedded inside `index.html`, so there is no `photos` folder to u
 4. **Sales Enablement Tools**: a pricing calculator and proposal generator for the sales team.
 5. **Static Site Rebuild, Web Performance & AI-Readiness**: Zola SSG rebuild (`224` canonical pages, `108` redirects), WebP + OG-JPEG image pipeline (`305.7 → 53.9 MB`), `142` `FAQPage` + `72/72` `BlogPosting` schemas, `/llms-full.txt`, and `81` localized market snapshots.
 6. **[Lead Extractor](https://github.com/VarunNaiduu/Lead-Extractor)** adapts Sellbird for restaurant and channel partner research, website review and approval-based outreach.
+7. **[Menu Ninja](https://github.com/namank2011/menuninjabynamank) *(Contributor)***: contributed backend persistence/extraction hardening, user-selectable Gemini model support (including Hydrogen, Neon, and Carbon), unit tests, and repository cleanup.
+8. **[Wonder World Kids Learning](https://github.com/namankshetri7-maker/Game) *(Contributor)***: contributed Express gzip compression, Cache-Control asset headers, and Vite `manualChunks` bundle splitting alongside upstream SEO and WebP updates.
+9. **[Recaho Customer Support Agent](https://github.com/VarunNaiduu/Recaho-Support)**: Parlant 4.0.9 + Gemini front-door support agent wired to Recaho AWS AppSync GraphQL (`sendEmailWithData`), Cognito auth, 5 MB image attachments, and an embeddable React widget (`RecahoSupportWidget.jsx`).
+10. **[Recaho Information Gain Research](https://github.com/VarunNaiduu/recaho-information-gain)** *(Private)*: Python 3.13 static HTML extraction and SEO research pipeline auditing `270` staging and `422` production URLs across `21` information-gain hypotheses.
 
 The figures on the page are reported platform and website-level metrics. They do not by themselves prove that a particular action caused the results. Generative AI reporting reflects impressions, not clicks, and does not cover every AI platform.
 
